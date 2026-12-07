@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CYBERPUNK 2077 // ALDO FATURRACHMAN — NETRUNNER ARCHIVE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="crt-scanlines" aria-hidden="true"></div>
+
+  <!-- STAGE 1: NETRUNNER BREACH PROTOCOL INTRO -->
+  <section id="cp-intro" class="intro-screen active">
+    <div class="cp-grid-overlay"></div>
+    <div class="cp-intro-box">
+      <div class="cp-sys-tag">// NIGHT CITY NETWATCH — BREACH PROTOCOL v2.077</div>
+      <h1 class="cp-glitch-title" data-text="ALDO FATURRACHMAN">ALDO FATURRACHMAN</h1>
+      <div class="cp-sub-role">CLASS: NETRUNNER // INFRASTRUCTURE &amp; NETWORK TECHNICIAN</div>
+
+      <div class="cp-terminal-feed">
+        <div>&gt; TARGET_UID: <span class="cyan">0098099657</span></div>
+        <div>&gt; SECTOR_NODE: <span class="yellow">SMKN 1 BLITAR // KELAS 11 TKJ</span></div>
+        <div>&gt; AUDIO_STREAM: <span class="pink">NIGHT CITY NETRUNNER PROTOCOL (CYBERPUNK DARKSYNTH)</span></div>
+        <div>&gt; DAEMON_STATUS: <span class="green">READY_TO_JACK_IN</span></div>
+      </div>
+
+      <button id="btn-jack-in" class="cp-cyber-btn">
+        <span>[ JACK IN // PLAY SOUNDTRACK &amp; ENTER ]</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- STAGE 2: MAIN CYBERPUNK 2077 CYBERDECK HUD -->
+  <main id="cp-cyberdeck" class="hud-wrapper">
+    <div class="cp-grid-overlay subtle"></div>
+
+    <!-- Top Cyberdeck Navbar -->
+    <header class="cp-topbar">
+      <div class="cp-brand">
+        <div class="cp-badge-icon">2077</div>
+        <div>
+          <div class="cp-title">CYBERDECK OS // NETRUNNER ARCHIVE</div>
+          <div class="cp-uid">USER: ALDO_FATURRACHMAN &nbsp;|&nbsp; NISN: 0098099657</div>
+        </div>
+      </div>
+
+      <!-- Complete 7 Modules -->
+      <nav class="cp-tabs" aria-label="Cyberdeck Modules">
+        <button class="cp-tab active" data-target="tab-biodata">01 // PROFIL</button>
+        <button class="cp-tab" data-target="tab-branding">02 // BRANDING &amp; BIO</button>
+        <button class="cp-tab" data-target="tab-education">03 // PENDIDIKAN</button>
+        <button class="cp-tab" data-target="tab-skills">04 // KEAHLIAN</button>
+        <button class="cp-tab" data-target="tab-projects">05 // PROYEK</button>
+        <button class="cp-tab" data-target="tab-certificates">06 // SERTIFIKAT</button>
+        <button class="cp-tab" data-target="tab-contact">07 // KONTAK</button>
+      </nav>
+
+      <!-- Audio Controls for "I Really Want to Stay at Your House" -->
+      <div class="cp-controls">
+        <div class="cp-audio-pill" title="BGM: Night City Netrunner Protocol — Cyberpunk Darksynth OST">
+          <button id="btn-bgm-toggle" class="cp-mini-btn">▶ BGM</button>
+          <div class="cp-eq paused" id="cp-eq"><span></span><span></span><span></span></div>
+          <input type="range" id="bgm-volume" min="0" max="100" value="80" aria-label="Volume BGM" />
+          <label for="mp3-upload" class="cp-mini-btn cp-mp3-label" title="Pilih File MP3 Lagu Asli dari Perangkat">+ MP3</label>
+          <input type="file" id="mp3-upload" accept="audio/*" hidden />
+        </div>
+        <button id="btn-replay-breach" class="cp-mini-btn" title="Ulangi Layar Breach">↺</button>
+      </div>
+    </header>
+
+    <!-- Main Cyberdeck Grid -->
+    <div class="cp-stage">
+      <!-- Left Column: Mercenary / Netrunner ID Card -->
+      <aside class="cp-profile-card">
+        <div class="cp-card-top">
+          <span class="net-tag">⚡ NETRUNNER // TKJ</span>
+          <span class="cred-tag">RANK: XI TKJ</span>
+        </div>
+
+        <div class="cp-photo-frame">
+          <img src="assets/foto-aldo.jpg" alt="Foto Profil Aldo Faturrachman" class="cp-photo" />
+          <div class="cp-scan-bar"></div>
+          <div class="cp-id-stamp">ID // 0098099657</div>
+        </div>
+
+        <h2 class="cp-char-name">ALDO FATURRACHMAN</h2>
+        <p class="cp-char-role">NETWORK &amp; IT ENTHUSIAST</p>
+
+        <div class="cp-track-ticker">
+          <span class="ticker-lbl">♪ NOW PLAYING:</span>
+          <span class="ticker-song">Night City Netrunner Protocol — Cyberpunk Darksynth OST</span>
+        </div>
+
+        <div class="cp-specs">
+          <div class="spec-line">
+            <span>KELAS</span>
+            <strong>11 TKJ — SMKN 1 BLITAR</strong>
+          </div>
+          <div class="spec-line">
+            <span>LAHIR</span>
+            <strong>BLITAR, 17 NOV 2009</strong>
+          </div>
+          <div class="spec-line">
+            <span>DOMISILI</span>
+            <strong>BLITAR, JAWA TIMUR</strong>
+          </div>
+          <div class="spec-line">
+            <span>STATUS</span>
+            <strong class="yellow">KKNI LV. II KOMPETEN</strong>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Column: Active Cyberdeck Module -->
+      <section class="cp-detail-panel">
+        <!-- 01. PROFIL & DATA DIRI -->
+        <div id="tab-biodata" class="cp-panel active">
+          <div class="panel-head">
+            <span class="panel-kicker">// MODULE 01 — CITIZEN &amp; RESONATOR DATABASE</span>
+            <h3>DATA DIRI &amp; IDENTITAS LENGKAP</h3>
+          </div>
+
+          <div class="cp-grid-2">
+            <div class="cp-tile">
+              <span class="tile-k">NAMA LENGKAP</span>
+              <strong class="tile-v">Aldo Faturrachman</strong>
+            </div>
+            <div class="cp-tile">
+              <span class="tile-k">NISN / NET-ID</span>
+              <strong class="tile-v">0098099657</strong>
+            </div>
+            <div class="cp-tile">
+              <span class="tile-k">KELAS &amp; SEKOLAH</span>
+              <strong class="tile-v">Kelas 11 TKJ — SMKN 1 Blitar</strong>
+            </div>
+            <div class="cp-tile">
+              <span class="tile-k">TEMPAT, TANGGAL LAHIR</span>
+              <strong class="tile-v">Blitar, 17 November 2009</strong>
+            </div>
+            <div class="cp-tile">
+              <span class="tile-k">DOMISILI</span>
+              <strong class="tile-v">Blitar, Jawa Timur, Indonesia</strong>
+            </div>
+            <div class="cp-tile">
+              <span class="tile-k">HOBI &amp; MINAT</span>
+              <strong class="tile-v">Bermain Game &amp; Mendengarkan Musik</strong>
+            </div>
+          </div>
+
+          <div class="cp-ram-box">
+            <div class="ram-row">
+              <span>UNION LEVEL // SERTIFIKASI KKNI LEVEL II TKJ (2025 – SEKARANG)</span>
+              <span class="yellow">KOMPETEN // VERIFIED</span>
+            </div>
+            <div class="ram-track">
+              <div class="ram-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02. PERSONAL BRANDING & TENTANG SAYA -->
+        <div id="tab-branding" class="cp-panel">
+          <div class="panel-head">
+            <span class="panel-kicker">// MODULE 02 — NETRUNNER MANIFESTO &amp; CHRONICLE</span>
+            <h3>PERSONAL BRANDING &amp; TENTANG SAYA</h3>
+          </div>
+
+          <div class="cp-manifesto-box">
+            <div class="manifesto-badge">✦ VALUE PROPOSITION // NETWORK &amp; IT ENTHUSIAST</div>
+            <p class="manifesto-quote">
+              “Teknisi muda Teknik Komputer dan Jaringan yang berfokus merancang, mengamankan, dan merawat infrastruktur jaringan yang stabil, terukur, dan efisien—memadukan ketelitian konfigurasi perangkat keras &amp; server dengan kreativitas antarmuka web modern.”
+            </p>
+          </div>
+
+          <div class="cp-bio-block">
+            <h4>HALO! SAYA ALDO FATURRACHMAN</h4>
+            <p>
+              Saya <strong>Aldo Faturrachman</strong> (lahir di Blitar, <strong>17 November 2009</strong>), saat ini menempuh pendidikan di <strong>Kelas 11 TKJ, SMKN 1 Blitar</strong>. Saya memiliki minat besar di bidang infrastruktur jaringan komputer, administrasi server, pemecahan masalah perangkat keras (<em>troubleshooting</em>), serta pengembangan web dasar.
+            </p>
+            <p>
+              Saya antusias mempelajari teknologi baru dan membangun sistem jaringan yang stabil serta efisien. Di luar aktivitas praktik laboratorium jaringan, hobi dan minat saya adalah <strong>bermain game</strong> dan <strong>mendengarkan musik</strong>.
+            </p>
+          </div>
+
+          <div class="cp-pillars">
+            <div class="cp-pillar">
+              <div class="p-code">SYS_01 // RELIABILITY</div>
+              <h4>INFRASTRUKTUR JARINGAN STABIL</h4>
+              <p>Merancang topologi LAN/WAN, segmentasi VLAN, manajemen bandwidth MikroTik, hingga terminasi kabel UTP dengan tingkat kerapian tinggi.</p>
+            </div>
+            <div class="cp-pillar">
+              <div class="p-code">SYS_02 // PRECISION</div>
+              <h4>DIAGNOSTIK &amp; TROUBLESHOOTING</h4>
+              <p>Menganalisis serta memperbaiki kendala perangkat keras komputer dan konfigurasi sistem operasi Windows &amp; Linux secara sistematis.</p>
+            </div>
+            <div class="cp-pillar">
+              <div class="p-code">SYS_03 // CREATIVITY</div>
+              <h4>DOKUMENTASI &amp; WEB MODERN</h4>
+              <p>Menyajikan konfigurasi jaringan dan dokumentasi proyek dalam bentuk web interaktif berbasis HTML, CSS, dan GitHub Pages.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03. RIWAYAT PENDIDIKAN -->
+        <div id="tab-education" class="cp-panel">
+          <div class="panel-head">
+            <span class="panel-kicker">// MODULE 03 — ACADEMIC ARCHIVE</span>
+            <h3>RIWAYAT PENDIDIKAN</h3>
+          </div>
+
+          <div class="cp-edu-list">
+            <div class="cp-edu-card">
+              <img src="assets/logo-smk.png" alt="Logo SMKN 1 Blitar" class="cp-school-logo" />
+              <div class="cp-edu-body">
+                <span class="edu-year">2025 – SEKARANG</span>
+                <h4>SMKN 1 Blitar</h4>
+                <div class="edu-major">Teknik Komputer dan Jaringan (Kelas 11)</div>
+                <p class="edu-addr">⌖ Jl. Kenari No. 30, Kel. Plosokerep, Kec. Sananwetan, Kota Blitar, Jawa Timur 66134</p>
+              </div>
+            </div>
+
+            <div class="cp-edu-card">
+              <img src="assets/logo-smp.png" alt="Logo SMP Negeri 1 Sutojayan" class="cp-school-logo" />
+              <div class="cp-edu-body">
+                <span class="edu-year">2022 – 2025</span>
+                <h4>SMP Negeri 1 Sutojayan</h4>
+                <div class="edu-major">Sekolah Menengah Pertama</div>
+                <p class="edu-addr">⌖ Jl. Diponegoro, Kel. Kedungbunder, Kec. Sutojayan, Kabupaten Blitar, Jawa Timur 66172</p>
+              </div>
+            </div>
+
+            <div class="cp-edu-card">
+              <img src="assets/logo-sd.png" alt="Logo SD Negeri Kalipang 01" class="cp-school-logo" />
+              <div class="cp-edu-body">
+                <span class="edu-year">2016 – 2022</span>
+                <h4>SD Negeri Kalipang 01</h4>
+                <div class="edu-major">Sekolah Dasar</div>
+                <p class="edu-addr">⌖ Jl. Raya Kalipang, Kel. Kalipang, Kec. Sutojayan, Kabupaten Blitar, Jawa Timur 66172</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04. KEAHLIAN (SKILLS) -->
+        <div id="tab-skills" class="cp-panel">
+          <div class="panel-head">
+            <span class="panel-kicker">// MODULE 04 — CYBERWARE &amp; FORTE CIRCUIT</span>
+            <h3>KEAHLIAN TEKNIS (SKILLS)</h3>
+          </div>
+
+          <div class="cp-hacks-list">
+            <div class="hack-card">
+              <div class="hack-ram">90% // CORE</div>
+              <div class="hack-body">
+                <div class="hack-top">
+                  <h4>JARINGAN KOMPUTER</h4>
+                  <span>NETWORKING // ICONIC</span>
+                </div>
+                <p>Konfigurasi jaringan lokal maupun luas, pembagian blok IP subnetting, routing dinamis/statis, serta terminasi kabel UTP.</p>
+                <div class="hack-tags"><span>LAN/WAN</span><span>Subnetting</span><span>Routing &amp; Switching</span><span>Crimping UTP</span></div>
+              </div>
+            </div>
+
+            <div class="hack-card">
+              <div class="hack-ram">88% // SYS</div>
+              <div class="hack-body">
+                <div class="hack-top">
+                  <h4>SISTEM &amp; PERANGKAT</h4>
+                  <span>HARDWARE // ICONIC</span>
+                </div>
+                <p>Instalasi dan konfigurasi sistem operasi Windows &amp; Linux, perakitan komputer, serta diagnosis kerusakan hardware &amp; software.</p>
+                <div class="hack-tags"><span>Windows</span><span>Linux</span><span>Perakitan PC</span><span>Troubleshooting</span></div>
+              </div>
+            </div>
+
+            <div class="hack-card">
+              <div class="hack-ram">85% // LAB</div>
+              <div class="hack-body">
+                <div class="hack-top">
+                  <h4>TOOLS &amp; SIMULASI</h4>
+                  <span>SIMULATION // LEGENDARY</span>
+                </div>
+                <p>Perancangan simulasi topologi enterprise, manajemen router MikroTik melalui Winbox, dan virtualisasi server.</p>
+                <div class="hack-tags"><span>Cisco Packet Tracer</span><span>Winbox (MikroTik)</span><span>VirtualBox / VMware</span></div>
+              </div>
+            </div>
+
+            <div class="hack-card">
+              <div class="hack-ram">75% // WEB</div>
+              <div class="hack-body">
+                <div class="hack-top">
+                  <h4>WEB DASAR</h4>
+                  <span>FRONTEND // LEGENDARY</span>
+                </div>
+                <p>Membangun struktur halaman web responsif serta memublikasikan portofolio statis secara online menggunakan GitHub Pages.</p>
+                <div class="hack-tags"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 05. PROYEK (PROJECTS) -->
+        <div id="tab-projects" class="cp-panel">
+          <div class="panel-head">
+            <span class="panel-kicker">// MODULE 05 — GIG LOG &amp; ECHO DATA BANK</span>
+            <h3>PROYEK (PROJECTS)</h3>
+          </div>
+
+          <div class="cp-projects-list">
+            <article class="cp-gig-card">
+              <div class="gig-top">
+                <span class="gig-code">01 // CISCO PACKET TRACER</span>
+                <span class="gig-status done">COMPLETED</span>
+              </div>
+              <h4>Simulasi Jaringan Kantor Multi-Lantai</h4>
+              <p>Merancang topologi jaringan menggunakan VLAN, DHCP Server, dan Static Routing untuk menghubungkan beberapa divisi secara efisien.</p>
+              <div class="hack-tags"><span>VLAN</span><span>DHCP Server</span><span>Static Routing</span><span>Cisco</span></div>
+            </article>
+
+            <article class="cp-gig-card">
+              <div class="gig-top">
+                <span class="gig-code">02 // MIKROTIK ROUTEROS</span>
+                <span class="gig-status done">COMPLETED</span>
+              </div>
+              <h4>Konfigurasi Hotspot &amp; Manajemen Bandwidth MikroTik</h4>
+              <p>Mengatur pembagian kecepatan internet menggunakan Simple Queue serta kustomisasi halaman login hotspot.</p>
+              <div class="hack-tags"><span>Winbox</span><span>Simple Queue</span><span>Hotspot Login</span></div>
+            </article>
+
+            <article class="cp-gig-card">
+              <div class="gig-top">
+                <span class="gig-code">03 // WEB DEVELOPMENT</span>
+                <span class="gig-status active">ACTIVE</span>
+              </div>
+              <h4>Website Portofolio Pribadi</h4>
+              <p>Membangun halaman profil dan dokumentasi proyek statis menggunakan HTML dan CSS yang di-hosting melalui GitHub Pages.</p>
+              <div class="hack-tags"><span>HTML5</span><span>CSS3</span><span>GitHub Pages</span></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 06. SERTIFIKASI & PENGHARGAAN -->
+        <div id="tab-certificates" class="cp-panel">
+          <div class="panel-head">
+            <span class="panel-kicker">// MODULE 06 — VERIFIED CREDENTIALS</span>
+            <h3>SERTIFIKASI &amp; PENGHARGAAN</h3>
+          </div>
+
+          <div class="cp-cert-grid">
+            <div class="cp-cert-card">
+              <img src="assets/sertifikat-ujikom.jpg" alt="Sertifikat Kompetensi Teknik Komputer dan Jaringan" class="cp-cert-img" />
+              <div class="cp-cert-body">
+                <span class="cert-badge">PREDIKAT: KOMPETEN // 23 JUNI 2026</span>
+                <h4>Sertifikat Kompetensi — Teknik Komputer dan Jaringan</h4>
+                <div class="cert-org">SMKN 1 Blitar &amp; CV. FIA Sejahtera Abadi</div>
+                <p>Skema Sertifikasi KKNI Level II pada Kompetensi Keahlian Teknik Komputer Jaringan (Nomor: <strong>400.3/692/101.6.11.12/2026</strong>).</p>
+              </div>
+            </div>
+
+            <div class="cp-cert-card">
+              <img src="assets/sertifikat-apis.jpg" alt="Sertifikat Kegiatan Pondok Ramadan 1446 H" class="cp-cert-img" />
+              <div class="cp-cert-body">
+                <span class="cert-badge">27 FEBRUARI – 2 MARET 2026</span>
+                <h4>Sertifikat Kegiatan Pondok Ramadan 1446 H</h4>
+                <div class="cert-org">Pondok Pesantren Asrama Perguruan Islam Salafiyyah (APIS) Sanan Gondang, Blitar</div>
+                <p>Telah mengikuti kegiatan Pondok Ramadan 1446 H Gelombang 3 yang diselenggarakan di Pondok Pesantren APIS Sanan Gondang, Gandusari, Blitar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 07. KONTAK & MEDIA SOSIAL -->
+        <div id="tab-contact" class="cp-panel">
+          <div class="panel-head">
+            <span class="panel-kicker">// MODULE 07 — HOLOCALL &amp; DIRECT UPLINK</span>
+            <h3>KONTAK &amp; MEDIA SOSIAL</h3>
+          </div>
+
+          <div class="cp-contact-grid">
+            <a href="mailto:aldo35812@gmail.com" class="cp-contact-tile">
+              <span class="cc-tag">✉ EMAIL DIRECT</span>
+              <strong>aldo35812@gmail.com</strong>
+            </a>
+
+            <a href="https://wa.me/6281805752376" target="_blank" rel="noopener" class="cp-contact-tile">
+              <span class="cc-tag">✆ WHATSAPP</span>
+              <strong>081805752376</strong>
+            </a>
+
+            <a href="https://github.com/aldo-35812" target="_blank" rel="noopener" class="cp-contact-tile">
+              <span class="cc-tag">⌘ GITHUB</span>
+              <strong>github.com/aldo-35812</strong>
+            </a>
+
+            <a href="https://instagram.com/ABOUT.YOU_AL" target="_blank" rel="noopener" class="cp-contact-tile">
+              <span class="cc-tag">◈ INSTAGRAM</span>
+              <strong>@ABOUT.YOU_AL</strong>
+            </a>
+
+            <div class="cp-contact-tile" id="copy-discord" title="Klik untuk menyalin username Discord">
+              <span class="cc-tag">◆ DISCORD (KLIK SALIN)</span>
+              <strong>kiro._1</strong>
+            </div>
+          </div>
+
+          <form id="net-msg-form" class="cp-msg-form">
+            <h4>KIRIM TRANSMISI LANGSUNG</h4>
+            <div class="form-row">
+              <input type="text" id="sender-name" placeholder="Nama Pengirim..." required />
+              <input type="email" id="sender-email" placeholder="Alamat Email..." required />
+            </div>
+            <textarea id="sender-msg" rows="3" placeholder="Tulis pesan atau ajakan kolaborasi..." required></textarea>
+            <button type="submit" class="cp-cyber-btn small-btn"><span>KIRIM SINYAL UPLINK ➔</span></button>
+          </form>
+
+          <div id="copy-toast" class="copy-toast"></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="cp-footer">
+      <span>© 2026 ALDO FATURRACHMAN — SMKN 1 BLITAR (XI TKJ)</span>
+      <span>BGM: NIGHT CITY NETRUNNER PROTOCOL (CYBERPUNK DARKSYNTH) // CYBERPUNK 2077 UI</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
